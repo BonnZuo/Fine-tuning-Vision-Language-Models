@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+runs/*
+!runs/.gitkeep
+data/raw/
+data/processed/
+
+.venv310/
