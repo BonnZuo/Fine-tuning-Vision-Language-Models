@@ -1,5 +1,4 @@
-# 面向图表问答的视觉语言模型微调与证据定位
-# Language Models and Evidence Localization for Chart Consultants
+# 面向图表问答的视觉语言模型微调与证据定位 Language Models and Evidence Localization for Chart Consultants
 
 输入一张图表和一个问题，输出简短答案和支持答案的一个或多个矩形框。以单卡 RTX 4090 为目标开发环境。
 
